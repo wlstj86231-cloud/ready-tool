@@ -39,7 +39,6 @@ const siblings = [
   ["농업 정책자금 백과", "https://policyfundpedia.com/", "농업 정책자금의 대상·한도·신청 시기 안내"],
   ["농기계 자산 수첩", "https://megapureunasset.kr/", "농기계마다 인수 상태·정비·사고·보험 기록"],
   ["영농폐기물 집하장 지도", "https://sumimap.com/", "지역별 영농폐기물 공동집하장 찾기"],
-  ["농기계 탁송 견적 비교", "https://tripmarking.com/", "농기계 탁송 견적 요청서와 견적 비교표"],
 ];
 
 const operatorTable = `<div class="table-scroll"><table class="info-table">

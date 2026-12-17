@@ -520,7 +520,7 @@ function renderNextSteps() {
     machinery: [
       `판매글에 올릴 사진은 <strong>보내기용 묶음</strong>으로 받고, 명판 제조번호 뒷자리나 번호판은 <a href="/tools/image-redactor/">사진 속 번호 가리기</a>로 가린 뒤 올리세요.`,
       `계약서·정비 영수증이 여러 장이면 <a href="/tools/pdf-organizer/">서류·사진 PDF 하나로 묶기</a>로 한 파일로 만들어 두세요.`,
-      `탁송이 필요하면 <a href="https://tripmarking.com/">농기계 탁송 견적 비교</a>에서 견적 받을 때 확인할 항목을 정리할 수 있습니다.`,
+      `탁송이 필요하면 <a href="https://tripmarking.com/agri/quote-compare/">농기계 탁송 견적 비교</a>에서 견적 받을 때 확인할 항목을 정리할 수 있습니다.`,
       `판매글을 올리거나 매물을 찾는다면 <a href="https://boribay.com/?category=MACHINERY&${BORIBAY_UTM}&utm_content=evidence-pack-machinery">보리장터 농기계 게시판</a>을 이용할 수 있습니다. 보리장터는 이 사이트와 같은 운영사(제이 미디어)의 지역 직거래 장터입니다.`,
     ],
     produce: [
